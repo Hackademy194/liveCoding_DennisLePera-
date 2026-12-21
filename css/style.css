@@ -1,0 +1,288 @@
+
+
+          /* ----- FONTS -----*/
+*{
+    font-family: "Montserrat", sans-serif;
+}
+
+h1, h2, h3, h4, .h2 {
+    font-family: "Bangers", system-ui, Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', sans-serif ;
+}
+
+     /* ---- VARIABILI ---- */
+:root {
+    --main: #e63946;
+    --sec: #ffcc29;
+    --blue: #247ba0;
+    --dark_ink: #111111;
+    --bg: #F7F0E3;
+    --white: #fff; 
+}
+
+     /* ---- BACKGROUND ----*/
+.bg-sec {
+    background-color: var(--sec);
+}
+.bg-main {
+    background-color: var(--main);
+}
+
+.bg-cream {
+    background-color: var(--bg);
+}
+
+.bg-blue {
+    background-color: var(--blue);
+}
+
+.bg-ink {
+    background-color: var(--dark_ink);
+}
+
+     /* ---- TESTI ---- */
+.text-main {
+    color: var(--main);
+}
+
+.text-ink {
+    color: var(--dark_ink);
+} 
+
+    /* ---- COLOR BORDER ---- */
+
+.border-ink {
+    border: 2px solid var(--dark_ink);
+}
+
+.border-ink-4 {
+    border: 3px solid var(--dark_ink);
+}
+
+
+/* ---- HEADER ---- */
+
+.txt-h3 {
+    font-size: 4vw;
+}
+
+.txt-h1 {
+    font-size: 9vw;
+    line-height: .8;
+}
+
+.txt-p {
+    font-size: 1.5vw;
+    font-weight: 500;
+}
+
+
+ .btnDrop {
+    background-color: var(--sec);
+    color: var(--dark_ink);
+    box-shadow:  4px 4px 0px var(--dark_ink) ;
+    border-radius: 2px;
+    font-size: 20px;
+    padding: 5px 15px;
+    transition: .5s;
+ }
+
+ .btnDrop:hover {
+    box-shadow:  4px 4px 10px var(--dark_ink) ;
+    background-color: var(--blue);
+    color: var(--white);
+ }
+
+ /* ---- QUERY DELLA HEADER ---- */
+
+ @media screen and (max-width:991px) {
+.txt-h3 {
+    font-size: 7vw;
+}
+
+.txt-h1 {
+    font-size: 16vw;
+    line-height: .8;
+}
+
+.txt-p {
+    font-size: 3vw;
+    font-weight: 500;
+}
+
+
+ .btnDrop {
+
+    box-shadow:  4px 4px 0px var(--dark_ink) ;
+    border-radius: 2px;
+    font-size: 15px;
+    margin-bottom: 20px;
+ }
+
+ }
+
+
+ /* ---- NAVBAR ---- */
+
+ .navbar {
+    position: sticky;
+    top: 0;
+    z-index: 1;
+ }
+
+.img-custom {
+    width:150px;
+}
+
+/* ---- FIGURE ----*/
+ 
+.card-figure {
+    box-shadow: 4px 4px var(--dark_ink);
+}
+
+
+
+
+/* ---- PROCESSO CARD ---- */
+
+.border-time-left {
+    padding-right: 12px;
+    padding-left: 3rem;
+    border-left: 3px solid ;
+}
+
+.border-time-right {
+    padding-right: 3rem;
+    padding-left: 12px;
+    border-right: 3px solid var(--dark_ink);
+}
+
+.timeline-title {
+    text-shadow: 3px 3px var(--dark_ink);
+}
+
+.timeline-left, .timeline-right {
+    position: relative;
+}
+
+.timeline-left::before {
+    content: "";
+    position: absolute;
+    top: 43px;
+    left: -17px;
+    width: 30px;
+    height: 30px;
+    background-color: var(--bg);
+    border-top: 3px solid var(--dark_ink) ;
+    border-left: 3px solid var(--dark_ink);
+    transform: rotateZ(316deg);
+}
+
+.timeline-right::before {
+    content: "";
+    position: absolute;
+    top: 43px;
+    right: -17px;
+    width: 30px;
+    height: 30px;
+    background-color: var(--bg);
+    border-top: 3px solid var(--dark_ink) ;
+    border-left: 3px solid var(--dark_ink);
+    transform: rotateZ(135deg);
+}
+
+.timeline-left::after {
+    content: "";
+    position: absolute;
+    top: 43px;
+    left: -66px;
+    width: 25px;
+    height: 25px;
+    border-radius: 50%;
+    background-color: var(--sec);
+    border: 3px solid var(--dark_ink) ;
+
+}
+
+.timeline-right::after {
+    content: "";
+    position: absolute;
+    top: 43px;
+    right: -66px;
+    width: 25px;
+    height: 25px;
+    border-radius: 50%;
+    background-color: var(--sec);
+    border: 3px solid var(--dark_ink) ;
+
+}
+
+
+ @media screen and (max-width:991px) {
+
+
+     .border-time-right, .border-time-left {
+        border: none;
+        padding: 30px;
+     }
+
+
+     .timeline-left::before , .timeline-right::before,
+     .timeline-left::after , .timeline-right::after {
+         display: none;
+     }
+ 
+ }
+
+ /* ----LAB ---- */
+
+.img-position-bottom {
+    position: relative;
+    top:43px ;
+    left: 10px;
+}
+
+.img-position {
+    position: relative;
+    top: -30px;
+    left: -38px;
+}
+
+
+
+/* ---- CARD PRIMA E DOPO ---- */
+
+.img-cosmic {
+    position: relative;
+    top: 20px;
+    left: -120px;
+}
+
+@media screen and (max-width:991px) {
+
+   .img-position-bottom {
+   position: relative;
+   top:0px ;
+   left: 0px;
+}
+
+
+   .img-position {
+   position: relative;
+   top: 0px;
+   left: 0px;
+}
+
+
+.img-cosmic {
+    position: relative;
+    top: 0px;
+    left: 0px;
+}
+   
+}
+
+/* ---- ULTIMI DROP ---- */
+
+.img-drop {
+    max-height: 309px;
+}
